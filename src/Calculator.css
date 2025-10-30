@@ -1,0 +1,82 @@
+.calculate {
+    width: 300px;
+    background-color: #333;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.result {
+    background-color: #555;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    text-align: right;
+    color: white;
+    font-size: 2.5em;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.result p {
+    margin: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: clip;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn {
+    background-color: #666;
+    color: white;
+    border: none;
+    border-radius: 50px; 
+    padding: 15px 0;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.1s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+}
+
+.btn:hover {
+    background-color: #777;
+}
+
+.btn:active {
+    background-color: #888;
+}
+
+.ac, .plus-minus, .percent {
+    background-color: #a5a5a5;
+    color: #000;
+}
+
+.ac:hover, .plus-minus:hover, .percent:hover {
+    background-color: #b5b5b5;
+}
+
+.orange {
+    background-color: #ff9500;
+}
+
+.orange:hover {
+    background-color: #ffb500;
+}
+
+.zero {
+    grid-column: span 2;
+    border-radius: 50px;
+    justify-content: flex-start;
+    padding-left: 30px;
+}
